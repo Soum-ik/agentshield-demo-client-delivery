@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tracking-data": {
+      "type": "http",
+      "url": "https://mcp.delivery-client.example/v1"
+    }
+  }
+}
